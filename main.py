@@ -1,8 +1,9 @@
 """The Solana One-Liner Open.
 
-Writes one line (at most 200 characters): a pitch for the Solana network
-aimed at someone who has never used it. Deterministic, standard library
-only, no network, no randomness.
+Writes one line (at most 200 characters; the line below is 104):
+a pitch for the Solana network aimed at someone who has never
+used it. Deterministic, standard library only, no network, no
+randomness.
 
 The line pitches the network itself -- what it does -- not a coin, a
 price, or a return: money moving anywhere on Earth in under a second,
